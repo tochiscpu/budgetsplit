@@ -1,0 +1,19 @@
+{
+    "prices": {
+        "balance": 1000.1,
+        "wants": 70.01,
+        "roth": 150.01,
+        "investments": 400.04,
+        "savings": 150.01,
+        "tenk": 100.01,
+        "college fund": 130.01
+    },
+    "percentages": {
+        "wants": 7,
+        "savings": 15,
+        "tenk": 10,
+        "roth": 15,
+        "investments": 40,
+        "college fund": 13
+    }
+}

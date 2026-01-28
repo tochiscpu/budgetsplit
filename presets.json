@@ -1,0 +1,17 @@
+{
+    "default": {
+        "wants": 15,
+        "needs": 10,
+        "savings": 25,
+        "roth": 10,
+        "investments": 35
+    },
+    "net worth": {
+        "wants": 7,
+        "savings": 15,
+        "tenk": 10,
+        "roth": 15,
+        "investments": 40,
+        "college fund": 13
+    }
+}
